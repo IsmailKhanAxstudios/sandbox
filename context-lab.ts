@@ -5,7 +5,7 @@ dotenv.config();
 
 const deepseek = new OpenAI({
   baseURL: "https://api.deepseek.com",
-  apiKey: "sk-4768b56786264b76bda63eeba118ff2f",
+  apiKey: "sk-YOURAPIKEY",
 });
 
 // ==========================================
